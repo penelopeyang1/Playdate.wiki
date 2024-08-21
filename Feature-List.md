@@ -5,7 +5,7 @@ Playdate redefines gaming matchmaking by focusing on forging deep, one-on-one co
 The unique features are designed to help you find _the_ ultimate duo for your next gaming session.
 
 ## Feature #1: Matching
-**Location:** Matching page
+**Location:** Match page
 
 - **Create:** Users can “match” with other users based on preference.
 - **Read:** Users can see all their matches.
@@ -35,7 +35,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 ---
 
 ## Feature #4: Messaging
-**Location:** Profile page
+**Location:** Chats page
 
 - **Create:** Users can send messages to their matches.
 - **Read:** Users can view sent and received messages with matches.
