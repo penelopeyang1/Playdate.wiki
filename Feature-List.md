@@ -1,5 +1,7 @@
 # MVP List
+## Gaming is Better Together: Meet Your Duo
 Playdate redefines gaming matchmaking by focusing on forging deep, one-on-one connections between gamers. 
+
 The unique features are designed to help you find _the_ ultimate duo for your next gaming session.
 
 ## Feature #1: Matching
