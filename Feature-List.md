@@ -1,6 +1,6 @@
 # MVP List
 Playdate redefines gaming matchmaking by focusing on forging deep, one-on-one connections between gamers. 
-The unique features are designed to help you find _the_ ultimate duo for your next adventure.
+The unique features are designed to help you find _the_ ultimate duo for your next gaming session.
 
 ## Feature #1: Matching
 **Location:** Matching page
