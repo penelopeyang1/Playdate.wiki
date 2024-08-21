@@ -4,7 +4,7 @@ Playdate redefines gaming matchmaking by focusing on forging deep, one-on-one co
 
 The unique features are designed to help you find _the_ ultimate duo for your next gaming session.
 
-## Feature #1: Matching
+## Matching
 **Location:** Match page
 
 - **Create:** Users can “match” with other users based on preference.
@@ -14,7 +14,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Feature #2: Games
+## Games
 **Location:** Profile page & mini profiles
 
 - **Create:** Users can add a game or multiple games to their profiles.
@@ -24,7 +24,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Feature #3: Clips
+## Clips
 **Location:** Profile page & mini profiles
 
 - **Create:** Users can create clips that can be pinned to their profiles.
@@ -34,7 +34,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Feature #4: Messaging
+## Messaging
 **Location:** Chats page
 
 - **Create:** Users can send messages to their matches.
@@ -44,7 +44,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Feature #5: User Ranking System
+## Bonus: User Ranking System
 **Location:** Profile page & mini profiles
 
 **Playdate Ranks:** Bronze, Silver, Gold, Platinum, MVD (Most Valuable Duo)
@@ -56,7 +56,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Feature #6: Games Playlist
+## Bonus: Games Playlist
 **Location:** Messaging > Chat
 
 - **Create:** Users can add games to a playlist.
