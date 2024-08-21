@@ -152,7 +152,7 @@
 ## View Ratings
 **As a logged-in or logged-out user**, I want to be able to view my own ratings and the ratings of others.
 - **When I’m on a user’s mini profile:**
-  - I can see the average rating they’ve received from other users based on their rating rank measured by how many points they have received which stacks and determines their ranking from Bronze to MVD (Most Valuable Duo).
+  - I can view a user's average rating, which is determined by the total points they've accumulated. These points contribute to their rank, ranging from Bronze to MVD (Most Valuable Duo).
 - **So that I can gauge their reputation within the community.**
 
 ## Update Ratings
