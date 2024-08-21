@@ -38,7 +38,7 @@
 
 ## Create Matches
 **As a logged-in user**, I want to be able to match with other users to play games with based on my preferences.
-- **When I’m on the /matching page:**
+- **When I’m on the `/match` page:**
   - I can specify my preferences by using a filter and see a list of potential matches one by one.
   - I can swipe right on a user (called 'Queueing')
   - I can swipe left on a user (called 'Dodging')
@@ -46,20 +46,20 @@
 
 ## View Matches
 **As a logged-in user**, I want to be able to view all my matches.
-- **When I’m on the /matching page:**
+- **When I’m on the `/match` page:**
   - I can see a list of users who have accepted my match requests.
 - **So that I can easily see who I’ve matched with.**
 
 ## Update Matches
 **As a logged-in user**, I want to be able to update my matches by deleting or starring them.
-- **When I’m on the /matching page:**
+- **When I’m on the `/match` page:**
   - I can star matches I’m particularly interested in.
   - I can delete matches I’m no longer interested in.
 - **So that I can organize my matches based on my interest level.**
 
 ## Delete Matches
 **As a logged-in user**, I want to be able to delete matches that I no longer want to see.
-- **When I’m on the /matching page:**
+- **When I’m on the `/match` page:**
   - I can click “Delete” next to a match to remove it.
 - **So that I can keep my match list relevant to my current interests.**
 
@@ -125,19 +125,19 @@
 
 ## View Messages
 **As a logged-in user**, I want to be able to view sent and received messages with my matches.
-- **When I’m on the /chats page:**
+- **When I’m on the `/chats` page:**
   - I can see a list of all messages exchanged with each match.
 - **So that I can keep track of our conversations.**
 
 ## Update Messages
 **As a logged-in user**, I want to be able to edit my sent messages.
-- **When I’m on the /chats page:**
+- **When I’m on the `/chats` page:**
   - I can click “Edit” next to a sent message to modify its content.
 - **So that I can correct any mistakes in my messages.**
 
 ## Delete Messages
 **As a logged-in user**, I want to be able to delete messages with other users.
-- **When I’m on the /chats page:**
+- **When I’m on the `/chats` page:**
   - I can delete any message I’ve sent or received.
 - **So that I can remove messages I no longer want to keep.**
 
