@@ -141,7 +141,7 @@
   - I can delete any message I’ve sent or received.
 - **So that I can remove messages I no longer want to keep.**
 
-# User Ranking System
+# Playdate User Ranking System
 
 ## Create Ratings
 **As a logged-in user**, I want to be able to rate my matches to reflect my experience with them.
