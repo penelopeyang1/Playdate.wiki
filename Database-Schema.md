@@ -1,1 +1,1 @@
-Welcome to the Playdate wiki!
+![](https://cdn.discordapp.com/attachments/1179338955058057298/1275715701662945310/Screenshot_2024-08-21_001812.png?ex=66c6e654&is=66c594d4&hm=7c521019465611de49b423d070af9be9df37c0d39ec4fc2a88d9ee8f07690b73&)
