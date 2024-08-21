@@ -18,7 +18,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 **Location:** Profile page & mini profiles
 
 - **Create:** Users can add a game or multiple games to their profiles.
-- **Read:** Users can see their own games, as well as other gamers’ games.
+- **Read:** Users can see their own games, as well as other gamers’ games and corresponding ranks if applicable.
 - **Update:** Users can update their games and stats.
 - **Delete:** Users can delete specific games from their profile.
 
