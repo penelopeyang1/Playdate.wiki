@@ -44,7 +44,7 @@ The unique features are designed to help you find _the_ ultimate duo for your ne
 
 ---
 
-## Bonus: User Ranking System
+## Bonus: Playdate User Ranking System
 **Location:** Profile page & mini profiles
 
 **Playdate Ranks:** Bronze, Silver, Gold, Platinum, MVD (Most Valuable Duo)
