@@ -2,8 +2,8 @@
 
 ## Sign Up
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-	- When I'm on the `/signup` page:
-		- I would like to be able to enter my email, gamertag, first name, preferred password, and profile picture on a clearly laid out form.
+	- When I'm on the `/signup` page: (has multiple sections in the modal)
+		- I would like to be able to enter my email, gamertag, first name, preferred password, gender, age, region, playing style, select if I have a mic, and platforms(ex: console or pc), and profile picture on a clearly laid out form.
 		- I would like the website to log me in upon successful completion of the sign-up form.
 - So that I can seamlessly access the site's functionality
 
@@ -37,10 +37,11 @@
 # Matching
 
 ## Create Matches
-**As a logged-in user**, I want to be able to match with other users based on my preferences.
+**As a logged-in user**, I want to be able to match with other users to play games with based on my preferences.
 - **When I’m on the /matching page:**
-  - I can specify my preferences and see a list of potential matches.
-  - I can send a match request to another user.
+  - I can specify my preferences by using a filter and see a list of potential matches one by one.
+  - I can swipe right on a user (called 'Queueing')
+  - I can swipe left on a user (called 'Dodging')
 - **So that I can connect with other gamers who match my preferences.**
 
 ## View Matches
@@ -91,9 +92,9 @@
 # Clips
 
 ## Create Clips
-**As a logged-in user**, I want to be able to create clips and pin them to my profile.
+**As a logged-in user**, I want to be able to add clips of my gaming highlights and pin them to my profile.
 - **When I’m on my profile page:**
-  - I can upload video clips, add a title, and write a description.
+  - I can upload video gaming clips, add a title, select the game it's from, and write a description.
 - **So that I can share memorable gaming moments with others.**
 
 ## View Clips
@@ -118,25 +119,25 @@
 
 ## Send Messages
 **As a logged-in user**, I want to be able to send messages to my matches.
-- **When I’m on a match’s profile page:**
-  - I can type and send a message to the match.
+- **When I’m on my chat page:**
+  - I can type and send a message to a match.
 - **So that I can communicate and plan gaming sessions.**
 
 ## View Messages
 **As a logged-in user**, I want to be able to view sent and received messages with my matches.
-- **When I’m on the /profile page:**
+- **When I’m on the /chats page:**
   - I can see a list of all messages exchanged with each match.
 - **So that I can keep track of our conversations.**
 
 ## Update Messages
 **As a logged-in user**, I want to be able to edit my sent messages.
-- **When I’m on the /profile page:**
+- **When I’m on the /chats page:**
   - I can click “Edit” next to a sent message to modify its content.
 - **So that I can correct any mistakes in my messages.**
 
 ## Delete Messages
 **As a logged-in user**, I want to be able to delete messages with other users.
-- **When I’m on the /profile page:**
+- **When I’m on the /chats page:**
   - I can delete any message I’ve sent or received.
 - **So that I can remove messages I no longer want to keep.**
 
@@ -145,13 +146,13 @@
 ## Create Ratings
 **As a logged-in user**, I want to be able to rate my matches to reflect my experience with them.
 - **When I’m on a match’s mini profile:**
-  - I can give a rating from Bronze to MVD (Most Valuable Duo).
+  - I can give a rating from one to ten rating points.
 - **So that I can provide feedback on my gaming experience with them.**
 
 ## View Ratings
 **As a logged-in or logged-out user**, I want to be able to view my own ratings and the ratings of others.
 - **When I’m on a user’s mini profile:**
-  - I can see the rating they’ve received from other users.
+  - I can see the average rating they’ve received from other users based on their rating rank measured by how many points they have received which stacks and determines their ranking from Bronze to MVD (Most Valuable Duo).
 - **So that I can gauge their reputation within the community.**
 
 ## Update Ratings
