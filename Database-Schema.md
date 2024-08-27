@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/1179338955058057298/1275850616845107220/Screenshot_2024-08-21_091431.png?ex=66c763fb&is=66c6127b&hm=8d02346925842a84efa68f1071f72203b5cad1d633be2222e14540f35ebd29c2&=&format=webp&quality=lossless&width=1410&height=754)
+![](file:///Users/penelopeyang/Desktop/playdate-schema-2.png)
